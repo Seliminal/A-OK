@@ -1,0 +1,23 @@
+Home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    padding: 1rem 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size:1.5rem;
+    font-family: 'Helvetica Bold', sans-serif;
+    transition: color 0.3s ease;
+}
